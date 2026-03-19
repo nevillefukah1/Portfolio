@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .port {
+            display: flex;
+            flex-direction: row;
+            justify-content: space-around;
+        }
+        
+        .portfoliosec {
+            text-align: center;
+            align-items: center;
+        }
+        
+        .portfoliosec hr {
+            width: 10%;
+            border: 1px solid red;
+            margin-left: 45%;
+        }
+    </style>
+</head>
+
+<body>
+    <section>
+        <div class="navigation">
+            <div class="logo">
+                <img src="./images/logo.jpg" alt="logo">
+            </div>
+
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a active href="about.html">About</a></li>
+                    <li><a href="portfolio.html">Portfolio</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <button style="display: grid;" id="hire">Hire Me</button>
+        </div>
+    </section>
+    <section class="Portfolio">
+        <div class="port">
+            <h1>Portfolio</h1>
+            <hr>
+        </div>
+        <div class="service">
+            <h2>What Services You Will Get From Me</h2>
+            <p> Here are some of the services am rendering.</p>
+            <hr>
+        </div>
+    </section>
+    <section container>
+        <div class="grid-container">
+            <div>
+                <img src="./images/pic 1.png" alt="pic 1">
+                <img src="./images/pic 2.png" alt="pic 2">
+                <img src="./images/pic 3.png" alt="pic 3">
+            </div>
+            <div>
+                <img src="./images/pic 4.png" alt="pic 4">
+                <img src="./images/pic 5.jpg" alt="pic 5">
+                <img src="./images/pic 6.jpg" alt="pic 6">
+            </div>
+            <div>
+                <img src="./images/pic 7.jpg" alt="pic 7">
+                <img src="./images/pic 8.jpg" alt="pic 8">
+                <img src="./images/pic 9.jpg" alt="pic 9">
+            </div>
+        </div>
+    </section>
+</body>
+
+</html>
